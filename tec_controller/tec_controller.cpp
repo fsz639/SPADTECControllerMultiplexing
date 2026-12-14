@@ -39,7 +39,7 @@ static const int SHDN_GPIO   = 45; // P8.11 (Driver Shutdown)
 
 // I2C-1 configuration: MCP4725 DAC (P9.19 / P9.20)
 #define I2C_BUS_DAC     "/dev/i2c-2"
-#define MCP4725_ADDR    0x60     // Standard address
+#define MCP4725_ADDR    0x64     // Standard address
 #define DAC_VDD         5.00     // DAC supply voltage (5.0V)
 #define MAX_SETPOINT_V  1.50     // Absolute maximum safe limit for MAX1968 CTLI pin
 #define DAC_MAX_RAW     4095.0   // 12-bit resolution
