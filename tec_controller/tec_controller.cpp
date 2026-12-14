@@ -203,8 +203,8 @@ static double read_temp(int ch) {
     if (v <= 0.0 || v >= VSUPPLY) return NAN;
     
     double R = R_TOP * v / (VSUPPLY - v);
-    //return 1.0 / (1.0 / T0_KELVIN + (1.0 / BETA) * log(R / R0_NTC)) - 273.15; // Theoretical temperature value (not accurate)
-    return (-65.158 * v) + 70.199; // With post-calibration
+    return 1.0 / (1.0 / T0_KELVIN + (1.0 / BETA) * log(R / R0_NTC)) - 273.15; // Theoretical temperature value
+    //return (-65.158 * v) + 70.199; // With post-calibration
 }
 
 // ---------- Operational Modes ----------
