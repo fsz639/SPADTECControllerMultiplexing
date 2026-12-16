@@ -23,8 +23,8 @@ using namespace std;
 #define TEMP_SET    18.0
 
 // Timing configuration
-#define SLOT_US      100000   // 100 ms active time per channel
-#define DEAD_US        2000   // 2 ms dead time (SHDN=0) during channel switching
+#define SLOT_US      500000   // 500 ms active time per channel
+#define DEAD_US        10000   // 10 ms dead time (SHDN=0) during channel switching
 
 // Hardware pin mapping
 static const int SEL_GPIO[4] = { 66, 67, 69, 68 }; // P8.7, P8.8, P8.9, and P8.10
