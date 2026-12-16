@@ -23,7 +23,7 @@ using namespace std;
 #define TEMP_SET    18.0
 
 // Timing configuration
-#define SLOT_US      6000000   // 6000 ms active time per channel
+#define SLOT_US      10000000   // 10000 ms active time per channel
 #define DEAD_US        10000   // 10 ms dead time (SHDN=0) during channel switching
 
 // Hardware pin mapping
