@@ -207,7 +207,7 @@ static double read_temp(int ch) {
     //double R = R_TOP * v / (VSUPPLY - v);
     //return 1.0 / (1.0 / T0_KELVIN + (1.0 / BETA) * log(R / R0_NTC)) - 273.15; 
     //POST-CALIBRATION TEMPERATURE VALUE
-    return (-72.359 * v) + 75.825;
+    return (-72.359 * v) + 76.225;
 }
 
 // ---------- Operational Modes ----------
