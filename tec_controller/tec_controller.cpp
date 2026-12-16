@@ -176,7 +176,7 @@ static double temp_to_volts(double target_temp_c) {
     //double r_ntc = R0_NTC * exp(BETA * exponent);
     //double v_dac = VSUPPLY * (r_ntc / (R_TOP + r_ntc)); 
     
-    double v_dac = -0.01382*target_temp_c+1.0479;   // VALUE POST CALIBRATION
+    double v_dac = -0.01382*target_temp_c+1.0679;   // VALUE POST CALIBRATION
     return v_dac;
 }
 
